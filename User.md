@@ -4,6 +4,7 @@ Welcome to user api wiki!
 
 # Summary
 [get info from token](#getinfotoken)  
+[generate token from email](#generatetoken)  
 [Update user from token, email](#updateuser)  
 
 ***
