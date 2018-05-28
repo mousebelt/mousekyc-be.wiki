@@ -1,0 +1,65 @@
+Welcome to admin api wiki!
+
+# Admin Backend APIS
+
+# Summary
+[admin signup](#signup)  
+[admin login](#login)  
+[admin approve user](#approve_user)  
+
+***
+
+## Description
+
+<a name="signup"/>
+
+- signup
+```
+/**
+ * @function: Admin user signup
+ * 
+ * @method: POST /signup
+ * 
+ * @param {String|Required} email
+ * @param {String|Required} password
+ * 
+ * @return
+ * { "status": 200, "msg": "success" }
+*/
+```
+
+<a name="login"/>
+
+- login
+```
+/**
+ * @function: Admin user login
+ * 
+ * @method: POST /login
+ * 
+ * @param {String|Required} email
+ * @param {String|Required} password
+ * 
+ * @return
+ * { "status": 200, "msg": "success", data: { token } }
+*/
+```
+
+<a name="approve_user"/>
+
+- approve_user
+```
+/**
+ * @function: Set approval status, approval description of user
+ * 
+ * @method: POST /approve_user
+ * 
+ * @param {String|Required} token
+ * @param {String|Required} useremail
+ * @param {String|Required} approvalStatus
+ * @param {String} approvalDescription
+ * 
+ * @return
+ * { "status": 200, "msg": "success", data: userInfo }
+*/
+```
