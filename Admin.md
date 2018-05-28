@@ -6,6 +6,7 @@ Welcome to admin api wiki!
 [admin signup](#signup)  
 [admin login](#login)  
 [admin approve user](#approve_user)  
+[list submissions](#listsubmissions)  
 
 ***
 
@@ -61,5 +62,23 @@ Welcome to admin api wiki!
  * 
  * @return
  * { "status": 200, "msg": "success", data: userInfo }
+*/
+```
+
+<a name="listsubmissions"/>
+
+- List submissions
+```
+/**
+ * @function: List submissions
+ * 
+ * @method: POST /submission_list
+ * 
+ * @param {String|Required} token
+ * @param {Number} offset
+ * @param {Number} count
+ * 
+ * @return
+ * { "status": 200, "msg": "success", data: [submission] }
 */
 ```
