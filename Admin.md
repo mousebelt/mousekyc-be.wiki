@@ -1,5 +1,7 @@
 Welcome to admin api wiki!
 
+>api prefix: /admin
+
 # Admin Backend APIS
 
 # Summary
