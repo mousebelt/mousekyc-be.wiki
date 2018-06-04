@@ -1,4 +1,5 @@
 Welcome to user api wiki!
+>api prefix: /user
 
 # User Backend APIS
 
