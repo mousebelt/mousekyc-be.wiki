@@ -29,7 +29,9 @@ Welcome to user api wiki!
  * userInfo = {
  *  email, token, approvalStatus, approvalDescriptin
  * }
-*/
+ * 
+ * approvalStatus = enum: ['NO_SUBMISSION_YET', PENDING', 'APPROVED', 'ACTION_REQUESTED', 'BLOCKED']
+ */
 ```
 
 <a name="generatetoken"/>
