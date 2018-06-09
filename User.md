@@ -54,7 +54,6 @@ Welcome to user api wiki!
 
 - Update user from token, email
 ```
-/**
  * @function: Update user from token, email
  * 
  * @method: POST /update
@@ -72,7 +71,9 @@ Welcome to user api wiki!
  * @param {String} adminMessage
  * @param {String} backgroundCheckId
  * 
+ * @param {file} identityDocument
+ * @param {file} selfie
+ * 
  * @return
  * { "status": 200, "msg": "success", data: userInfo }
-*/
 ```
