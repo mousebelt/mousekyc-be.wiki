@@ -60,19 +60,21 @@ Welcome to user api wiki!
  * 
  * @param {String|Required} email
  * @param {String|Required} token
- * @param {String} name
- * @param {String} phone
+ * 
+ * @param {String} firstname
+ * @param {String} lastname
  * @param {String} dob
+ * @param {String} documentExpireDate
  * @param {String} nationalityCountry
+ * @param {String} documentId
+ * 
+ * @param {String} phone
  * @param {String} residenceCountry
  * @param {String} residenceAddress
+ * 
  * @param {String} adminContact
- * @param {String} checkStatus
  * @param {String} adminMessage
  * @param {String} backgroundCheckId
- * 
- * @param {file} identityDocument
- * @param {file} selfie
  * 
  * @return
  * { "status": 200, "msg": "success", data: userInfo }
