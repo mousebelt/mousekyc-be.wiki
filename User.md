@@ -6,7 +6,9 @@ Welcome to user api wiki!
 # Summary
 [get info from token](#getinfotoken)  
 [generate token from email](#generatetoken)  
-[Update user from token, email](#updateuser)  
+[Update user info from token, email](#updateuser)  
+[Update user idendity document from token, email](#updateuseridentify)  
+[Update user selfie from token, email](#updateuserselfie)  
 
 ***
 
@@ -55,27 +57,52 @@ Welcome to user api wiki!
 - Update user from token, email
 ```
  * @function: Update user from token, email
- * 
+ *
  * @method: POST /update
- * 
+ *
  * @param {String|Required} email
  * @param {String|Required} token
- * 
+ *
  * @param {String} firstname
  * @param {String} lastname
  * @param {String} dob
  * @param {String} documentExpireDate
  * @param {String} nationalityCountry
  * @param {String} documentId
- * 
+ *
  * @param {String} phone
  * @param {String} residenceCountry
  * @param {String} residenceAddress
- * 
+ *
  * @param {String} adminContact
  * @param {String} adminMessage
  * @param {String} backgroundCheckId
- * 
+ *
  * @return
  * { "status": 200, "msg": "success", data: userInfo }
+ ```
+
+<a name="updateuseridentify"/>
+
+- Update user idendity document from token, email
 ```
+ * @method: POST /update/idendity
+ *
+ * @param {String} documentType
+ * @param {String} identityDocument
+ *
+ * @return
+ * { "status": 200, "msg": "success", data: userInfo }
+ ```
+
+<a name="updateuserselfie"/>
+
+- Update user idendity document from token, email
+```
+ * @method: POST /update/selfie
+ *
+ * @param {String} selfie
+ *
+ * @return
+ * { "status": 200, "msg": "success", data: userInfo }
+ ```
