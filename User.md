@@ -88,6 +88,9 @@ Welcome to user api wiki!
 ```
  * @method: POST /update/idendity
  *
+ * @param {String|Required} email
+ * @param {String|Required} token
+ *
  * @param {String} documentType
  * @param {String} identityDocument
  *
@@ -100,6 +103,9 @@ Welcome to user api wiki!
 - Update user idendity document from token, email
 ```
  * @method: POST /update/selfie
+ *
+ * @param {String|Required} email
+ * @param {String|Required} token
  *
  * @param {String} selfie
  *
