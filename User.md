@@ -86,7 +86,7 @@ Welcome to user api wiki!
 
 - Update user idendity document from token, email
 ```
- * @method: POST /update/idendity
+ * @method: POST /update/identity
  *
  * @param {String|Required} email
  * @param {String|Required} token
