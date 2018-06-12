@@ -9,6 +9,8 @@ Welcome to admin api wiki!
 [admin login](#login)  
 [admin approve user](#approve_user)  
 [list submissions](#listsubmissions)  
+[update user identity document](#updateuseridentity)  
+[update user selfie](#updateuserselfie)  
 
 ***
 
@@ -83,4 +85,38 @@ Welcome to admin api wiki!
  * @return
  * { "status": 200, "msg": "success", data: [submission] }
 */
+```
+
+<a name="updateuseridentity"/>
+
+- Update user's identity document
+```
+/**
+ * @function: Update user's identity document
+ * 
+ * @method: POST /update/identity
+ * 
+ * @param {String|Required} token
+ * @param {String|Required} useremail
+ * @param {String|Required} documentType
+ * @param {String|Required} identityDocument
+ * 
+ * @returns { status: 200, msg: "success", data: userRow }
+ */
+```
+<a name="updateuserselfie"/>
+
+- Update user's selfie
+```
+/**
+ * @function: Update user's identity selfie
+ * 
+ * @method: POST /update/selfie
+ * 
+ * @param {String|Required} token
+ * @param {String|Required} useremail
+ * @param {String|Required} selfie
+ * 
+ * @returns { status: 200, msg: "success", data: userRow }
+ */
 ```
