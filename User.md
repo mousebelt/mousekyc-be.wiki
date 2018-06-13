@@ -1,9 +1,11 @@
 Welcome to user api wiki!
->api prefix: /user
 
 # User Backend APIS
 
+>api prefix: /user
+
 # Summary
+
 [Get token from email](#get-token-from-email)  
 [Get user info from token](#get-user-info-from-token)  
 [Update user info from token](#update-user-info-from-token)  
