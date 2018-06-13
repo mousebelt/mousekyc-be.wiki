@@ -4,6 +4,7 @@ Welcome to global api wiki!
 
 # Summary
 [get countries](#getcountries)  
+[get image data](#getimage)  
 
 ***
 
@@ -23,5 +24,18 @@ Welcome to global api wiki!
             "name": "Belize",
             "alpha3": "BLZ"
         }
+*/
+```
+
+<a name="getimage"/>
+
+- get image data by filename
+```
+/**
+ * 
+ * @method: GET /image/:filename
+ * 
+ * @return
+ * { "status": 200, "msg": "success", data: base64_image }
 */
 ```
