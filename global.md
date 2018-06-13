@@ -3,8 +3,9 @@ Welcome to global api wiki!
 >api prefix: /global
 
 # Summary
-[get countries](#getcountries)  
-[get image data](#getimage)  
+
+[Get country list](#get-country-list)  
+[Get image data](#get-image-data)  
 
 ***
 
@@ -27,15 +28,55 @@ Welcome to global api wiki!
 */
 ```
 
-<a name="getimage"/>
-
-- get image data by filename
+## Get country list
 ```
-/**
- * 
- * @method: GET /image/:filename
- * 
- * @return
- * { "status": 200, "msg": "success", data: base64_image }
-*/
+ GET /countries
+```
+
+### RETURN
+
+* for successed case
+
+```javascript
+{ 
+    status: 200, 
+    msg: 'sccuess', 
+    data: [
+        {
+            "name": "Belize",
+            "alpha3": "BLZ"
+        }
+    ] 
+}
+```
+
+* for failed case
+
+```javascript
+{ status: 400, msg: err_msg, data: err }
+```
+
+
+## Get image data
+```
+ GET /image/:filename
+```
+### QUERY PARAMS
+
+Name | Type | Mandatory | Default | Description
+------------ | ------------ | ------------ | ------------ | ------------
+filename | String | Yes | undefined | filename stored in gridFS on the server
+
+### RETURN
+
+* for successed case
+
+```javascript
+{ status: 200, msg: 'sccuess', data: base64_image }
+```
+
+* for failed case
+
+```javascript
+{ status: 400, msg: err_msg, data: err }
 ```
