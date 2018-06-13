@@ -9,24 +9,8 @@ Welcome to global api wiki!
 
 ***
 
-## Description
+# Description
 
-<a name="getcountries"/>
-
-- get countries
-```
-/**
- * 
- * @method: GET /countries
- * 
- * @return
- * { "status": 200, "msg": "success", data: [country] }
- * country = {
-            "name": "Belize",
-            "alpha3": "BLZ"
-        }
-*/
-```
 
 ## Get country list
 ```
