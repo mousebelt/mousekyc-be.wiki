@@ -11,6 +11,7 @@ Welcome to admin api wiki!
 [list submissions](#listsubmissions)  
 [update user identity document](#updateuseridentity)  
 [update user selfie](#updateuserselfie)  
+[get user documents](#getuserdocuments)  
 
 ***
 
@@ -104,6 +105,7 @@ Welcome to admin api wiki!
  * @returns { status: 200, msg: "success", data: userRow }
  */
 ```
+
 <a name="updateuserselfie"/>
 
 - Update user's selfie
@@ -119,4 +121,32 @@ Welcome to admin api wiki!
  * 
  * @returns { status: 200, msg: "success", data: userRow }
  */
+```
+
+<a name="getuserdocuments"/>
+
+## Get user documents
+```
+ GET /userdocuments
+```
+### QUERY PARAMS
+
+Name | Type | Mandatory | Default | Description
+------------ | ------------ | ------------ | ------------ | ------------
+token | String | Yes | undefined | admin user token
+useremail | String | Yes | undefined | user email
+type | String | No | all | document type, { selfie | identityDocument | all }
+
+### RETURN
+
+* for successed case
+
+```javascript
+{ status: 200, msg: 'sccuess', data: [{type: base64_image}] }
+```
+
+* for failed case
+
+```javascript
+{ status: 400, msg: err_msg, data: err }
 ```
