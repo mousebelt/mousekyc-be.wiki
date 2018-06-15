@@ -116,7 +116,7 @@ approvalStatus | String | No | undefined | approval status filter, { 'NO_SUBMISS
 * for successed case
 
 ```javascript
-{ status: 200, msg: 'sccuess', data: [submission] }
+{ status: 200, msg: 'sccuess', data: { total, [submission] } }
 ```
 
 * for failed case
