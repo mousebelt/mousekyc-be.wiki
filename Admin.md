@@ -100,7 +100,7 @@ approvalDescription | String | No | undefined | description only for ACTION_REQU
 
 ## Get submission list
 ```
- POST /submission_list
+ GET /submission_list
 ```
 ### QUERY PARAMS
 
