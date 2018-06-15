@@ -46,7 +46,7 @@ password | String | Yes | undefined | admin password
 
 ## Admin login
 ```
- POST /login
+ POST /signin
 ```
 ### QUERY PARAMS
 
@@ -69,24 +69,6 @@ password | String | Yes | undefined | admin password
 { status: 400, msg: err_msg, data: err }
 ```
 
-<a name="approve_user"/>
-
-- approve_user
-```
-/**
- * @function: Set approval status, approval description of user
- * 
- * @method: POST /approve_user
- * 
- * @param {String|Required} token
- * @param {String|Required} useremail
- * @param {String|Required} approvalStatus
- * @param {String} approvalDescription
- * 
- * @return
- * { "status": 200, "msg": "success", data: userInfo }
-*/
-```
 
 ## Set approval status of the user
 ```
