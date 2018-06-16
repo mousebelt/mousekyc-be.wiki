@@ -116,7 +116,20 @@ approvalStatus | String | No | undefined | approval status filter, { 'NO_SUBMISS
 * for successed case
 
 ```javascript
-{ status: 200, msg: 'sccuess', data: { total, [submission] } }
+{ status: 200, msg: 'sccuess', data: { total, result: [submission] } }
+
+submission = {
+                "documentType": "PASSPORT",
+                "approvalStatus": "NO_SUBMISSION_YET",
+                "_id": "5b25814065da8b5b209a2892",
+                "email": "testuser@mail.com",
+                "password": "$2a$10$OLqgkzBhbJvNfTNMmfG31.gYMGEsF6XpDOtbSAbW2BJQ4yIcYthwC",
+                "default_password": "b6d4122",
+                "createdAt": "2018-06-16T21:29:36.999Z",
+                "updatedAt": "2018-06-16T21:29:37.000Z",
+                "__v": 0,
+                "time_diff": 641609
+            }
 ```
 
 * for failed case
