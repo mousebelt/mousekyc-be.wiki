@@ -115,7 +115,7 @@ backgroundCheckId | String | No | undefined | backgroundCheckId. If undefined, n
 Name | Type | Mandatory | Default | Description
 ------------ | ------------ | ------------ | ------------ | ------------
 token | String | Yes | undefined | token
-documentType | String | Yes | undefined | documentType. { PASSPORT | IDCARD }
+documentType | String | Yes | undefined | document type. { PASSPORT, IDCARD }
 identityDocument | String | Yes | undefined | base64_image raw data
 
 ### RETURN
