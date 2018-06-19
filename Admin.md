@@ -13,7 +13,6 @@ Welcome to admin api wiki!
 [Update user identity document](#update-user-identity-document)  
 [Update user selfie](#update-user-selfie)  
 [Get user documents](#get-user-documents)  
-[Search submission by email](#search-submission-by-email)  
 
 ***
 
@@ -206,7 +205,7 @@ Name | Type | Mandatory | Default | Description
 ------------ | ------------ | ------------ | ------------ | ------------
 token | String | Yes | undefined | admin user token
 useremail | String | Yes | undefined | user email
-type | String | No | all | document type, { selfie | identityDocument | all }
+type | String | No | all | document type, { selfie, identityDocument, all }
 
 ### RETURN
 
@@ -214,32 +213,6 @@ type | String | No | all | document type, { selfie | identityDocument | all }
 
 ```javascript
 { status: 200, msg: 'sccuess', data: [{type: base64_image}] }
-```
-
-* for failed case
-
-```javascript
-{ status: 400, msg: err_msg, data: err }
-```
-
-
-## Search submission by email
-```
- GET /submission/:useremail
-```
-### QUERY PARAMS
-
-Name | Type | Mandatory | Default | Description
------------- | ------------ | ------------ | ------------ | ------------
-token | String | Yes | undefined | admin user token
-useremail | String | Yes | undefined | user email
-
-### RETURN
-
-* for successed case
-
-```javascript
-{ status: 200, msg: 'sccuess', data: userinfo }
 ```
 
 * for failed case
