@@ -9,7 +9,7 @@ Welcome to admin api wiki!
 [Admin signup](#admin-signup)  
 [Admin login](#admin-login)  
 [Set approval status of the user](#set-approval-status-of-the-user)  
-[Get submission list](#get-submission-list)  
+[Get submission list by params](#get-submission-list-by-params)  
 [Update user identity document](#update-user-identity-document)  
 [Update user selfie](#update-user-selfie)  
 [Get user documents](#get-user-documents)  
@@ -99,7 +99,7 @@ approvalDescription | String | No | undefined | description only for ACTION_REQU
 ```
 
 
-## Get submission list
+## Get submission list by params
 ```
  GET /submission_list
 ```
@@ -111,6 +111,7 @@ token | String | Yes | undefined | admin user token
 offset | Number | No | 0 | offset from the latest
 count | Number | No | 16 | submission count
 approvalStatus | String | No | undefined | approval status filter, { 'NO_SUBMISSION_YET' | 'PENDING' | 'APPROVED' | 'ACTION_REQUESTED' | 'BLOCKED' }
+useremail | String | No | undefined | user email filter
 
 ### RETURN
 
