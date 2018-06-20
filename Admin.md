@@ -104,7 +104,7 @@ Name | Type | Mandatory | Default | Description
 ------------ | ------------ | ------------ | ------------ | ------------
 token | String | Yes | undefined | admin user token
 useremail | String | Yes | undefined | user email
-approvalStatus | String | Yes | undefined | approval status filter, { 'NO_SUBMISSION_YET' | 'PENDING' | 'APPROVED' | 'ACTION_REQUESTED' | 'BLOCKED' }
+approvalStatus | String | Yes | undefined | approval status filter, { 'NO_SUBMISSION_YET', 'PENDING', 'APPROVED', 'ACTION_REQUESTED', 'BLOCKED' }
 approvalDescription | String | No | undefined | description only for ACTION_REQUESTED status
 
 ### RETURN
