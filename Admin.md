@@ -133,7 +133,7 @@ Name | Type | Mandatory | Default | Description
 token | String | Yes | undefined | admin user token
 offset | Number | No | 0 | offset from the latest
 count | Number | No | 16 | submission count
-approvalStatus | String | No | undefined | approval status filter, { 'NO_SUBMISSION_YET' | 'PENDING' | 'APPROVED' | 'ACTION_REQUESTED' | 'BLOCKED' }
+approvalStatus | String | No | undefined | approval status filter, { 'NO_SUBMISSION_YET', 'PENDING', 'APPROVED', 'ACTION_REQUESTED', 'BLOCKED' }
 useremail | String | No | undefined | user email filter
 
 ### RETURN
@@ -174,7 +174,7 @@ Name | Type | Mandatory | Default | Description
 ------------ | ------------ | ------------ | ------------ | ------------
 token | String | Yes | undefined | admin user token
 useremail | String | Yes | undefined | user email
-documentType | String | Yes | undefined | document type, {'PASSPORT'|'IDCARD'}
+documentType | String | Yes | undefined | document type, { 'PASSPORT', 'IDCARD' }
 identityDocument | base64_image | Yes | undefined | base64 image raw data
 
 ### RETURN
