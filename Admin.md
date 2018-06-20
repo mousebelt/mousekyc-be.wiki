@@ -7,6 +7,7 @@ Welcome to admin api wiki!
 # Summary
 
 [Admin signup](#admin-signup)  
+[Verify admin user](#verify-admin-user)  
 [Admin login](#admin-login)  
 [Set approval status of the user](#set-approval-status-of-the-user)  
 [Get submission list by params](#get-submission-list-by-params)  
@@ -43,6 +44,29 @@ password | String | Yes | undefined | admin password
 ```javascript
 { status: 400, msg: err_msg, data: err }
 ```
+
+
+## Verify admin user
+```
+ GET /verify/:ownerConfirmToken
+```
+
+Approve admin user.
+
+### RETURN
+
+* for successed case
+
+```javascript
+{ status: 200, msg: 'sccuess' }
+```
+
+* for failed case
+
+```javascript
+{ status: 400, msg: err_msg, data: err }
+```
+
 
 ## Admin login
 ```
