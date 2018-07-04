@@ -6,7 +6,7 @@ Welcome to user api wiki!
 
 # Summary
 
-[Get token from email](#get-token-from-email)  
+[Get access token by email](#get-access-token-by-email)  
 [Get user info from token](#get-user-info-from-token)  
 [Update user info from token](#update-user-info-from-token)  
 [Update user idendity document from token](#update-user-idendity-document-from-token)  
@@ -17,14 +17,15 @@ Welcome to user api wiki!
 # Description
 
 
-## Get token from email
+## Get access token by email
 ```
- POST /gentoken
+ POST /initverify
 ```
 ### QUERY PARAMS
 
 Name | Type | Mandatory | Default | Description
 ------------ | ------------ | ------------ | ------------ | ------------
+apiKey | String | Yes | undefined | api scret key
 email | String | Yes | undefined | user email
 
 ### RETURN
@@ -32,7 +33,14 @@ email | String | Yes | undefined | user email
 * for successed case
 
 ```javascript
-{ status: 200, msg: 'sccuess', data: { token } }
+{
+    status: 200,
+    msg: "success",
+    data: {
+        accessToken,
+        callbackUrl
+    }
+}
 ```
 
 * for failed case
