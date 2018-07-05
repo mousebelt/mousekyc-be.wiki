@@ -37,8 +37,12 @@ email | String | Yes | undefined | user email
     status: 200,
     msg: "success",
     data: {
-        token,
-        callbackUrl
+          token,
+          frontendUrl,
+          passportInfoUrl,
+          statusInfoUrl,
+          baseUrl,
+          timestamp
     }
 }
 ```
