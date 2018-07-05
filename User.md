@@ -41,8 +41,7 @@ email | String | Yes | undefined | user email
           frontendUrl,
           passportInfoUrl,
           statusInfoUrl,
-          baseUrl,
-          timestamp
+          baseUrl
     }
 }
 ```
