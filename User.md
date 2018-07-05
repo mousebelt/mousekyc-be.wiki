@@ -19,7 +19,7 @@ Welcome to user api wiki!
 
 ## Get access token by email
 ```
- POST /initverify
+ POST /gentoken
 ```
 ### QUERY PARAMS
 
@@ -37,7 +37,7 @@ email | String | Yes | undefined | user email
     status: 200,
     msg: "success",
     data: {
-        accessToken,
+        token,
         callbackUrl
     }
 }
