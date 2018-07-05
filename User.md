@@ -6,6 +6,7 @@ Welcome to user api wiki!
 
 # Summary
 
+[init kyc](#init-kyc)  
 [Get access token by email](#get-access-token-by-email)  
 [Get user info from token](#get-user-info-from-token)  
 [Update user info from token](#update-user-info-from-token)  
@@ -17,7 +18,7 @@ Welcome to user api wiki!
 # Description
 
 
-## Get access token by email
+## init kyc
 ```
  POST /gentoken
 ```
@@ -51,6 +52,41 @@ email | String | Yes | undefined | user email
 ```javascript
 { status: 400, msg: err_msg, data: err }
 ```
+
+
+## Get access token by email
+```
+ POST /gentoken
+```
+### QUERY PARAMS
+
+Name | Type | Mandatory | Default | Description
+------------ | ------------ | ------------ | ------------ | ------------
+email | String | Yes | undefined | user email
+
+### RETURN
+
+* for successed case
+
+```javascript
+{
+    status: 200,
+    msg: "success",
+    data: {
+    email,
+    token,
+    approvalStatus: user.approvalStatus,
+    approvalDescription: user.approvalDescription
+    },
+}
+```
+
+* for failed case
+
+```javascript
+{ status: 400, msg: err_msg, data: err }
+```
+
 
 ## Get user info from token
 ```
