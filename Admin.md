@@ -33,13 +33,12 @@ password | String | Yes | undefined | admin password
 
 ### RETURN
 
-* for successed case
-
+* for successful case:
 ```javascript
 { status: 200, msg: 'sccuess' }
 ```
 
-* for failed case
+* for failed case:
 
 ```javascript
 { status: 400, msg: err_msg, data: err }
@@ -179,7 +178,7 @@ identityDocument | base64_image | Yes | undefined | base64 image raw data
 
 ### RETURN
 
-* for successed case
+* for successful case
 
 ```javascript
 { status: 200, msg: 'sccuess', data: user_info }
@@ -206,7 +205,7 @@ selfie | base64_image | Yes | undefined | base64 image raw data
 
 ### RETURN
 
-* for successed case
+* for successful case
 
 ```javascript
 { status: 200, msg: 'sccuess', data: user_info }
@@ -233,7 +232,7 @@ type | String | No | all | document type, { selfie, identityDocument, all }
 
 ### RETURN
 
-* for successed case
+* for successful case
 
 ```javascript
 { status: 200, msg: 'sccuess', data: [{type: base64_image}] }
