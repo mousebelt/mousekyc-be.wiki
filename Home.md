@@ -1,4 +1,7 @@
 Welcome to the norest-kyc-be wiki!
 
-# kyc backend endpoint
->http://54.152.190.110:3000
+# Hosted KYC Backend Endpoint:
+> https://kyc-server.mousebelt.com
+
+# While running locally, you can find at:
+> http://localhost:3000
